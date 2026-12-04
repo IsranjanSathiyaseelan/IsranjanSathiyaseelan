@@ -1,67 +1,108 @@
-<!-- Animated Wave Header -->
+<h1 align="center">Isranjan Sathiyaseelan</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0507,50:8b0000,100:ff003c&height=180&section=header&text=Isranjan%20Sathiyaseelan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
-</p>
-<!-- Terminal Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FF003C&center=true&vCenter=true&width=650&lines=%3E_Full-Stack+Developer+%7C+Software+Engineer;%3E_DevOps+%26+AI+Enthusiast;%3E_Building+AI-Powered+Applications;%3E_Exploring+ideas+%E2%86%92+Turning+concepts+into+software" alt="Typing SVG" />
+  Final-Year Software Engineering Student | Full-Stack Developer
 </p>
 
-```ts
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3500&pause=1500&color=C0392B&center=true&vCenter=true&width=650&lines=Full-Stack+Development;AI-Powered+Applications;Cloud+Computing+%26+DevOps;Turning+Ideas+into+Software" alt="Typing SVG" />
+</p>
+
+---
+
+### 01 — About Me
+
+I am a final-year Software Engineering student passionate about
+building scalable, reliable, and user-focused software solutions.
+
+My interests include full-stack development, artificial intelligence,
+cloud technologies, and modern software architecture.
+
+```typescript
 const isranjan = {
-  role: "Final-Year Software Engineering Student",
-  primaryTech: "TypeScript",
-  focus: ["Full-Stack Development", "Web Applications", "AI-Powered Solutions"],
-  mission: "Building useful things with code. Exploring ideas, solving problems, and turning concepts into working software."
+  role: "Software Engineering Student",
+  primaryLanguage: "TypeScript",
+  focus: [
+    "Full-Stack Development",
+    "AI-Powered Applications",
+    "Cloud & DevOps",
+    "Software Architecture"
+  ],
+  mission: "Turning ideas into meaningful software solutions."
 };
 ```
 
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-### `01`  Tech Stack
+### 02 — Technical Skills
 
 <table>
   <tr>
-    <td width="28%"><b>Languages</b></td>
+    <td width="28%"><b>Programming Languages</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=ts,js,java,python,cs&theme=dark" height="38" />
     </td>
   </tr>
   <tr>
-    <td><b>Development</b></td>
+    <td><b>Frontend Development</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,nestjs,express,spring,dotnet,tailwind&theme=dark" height="38" />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="38" />
     </td>
   </tr>
   <tr>
-    <td><b>Data & Infrastructure</b></td>
+    <td><b>Backend Development</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,aws,docker,kubernetes,linux&theme=dark" height="38" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,spring,dotnet&theme=dark" height="38" />
     </td>
   </tr>
   <tr>
-    <td><b>Tools I Use</b></td>
+    <td><b>Databases & ORM</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,prisma,vscode&theme=dark" height="38" />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,prisma&theme=dark" height="38" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux&theme=dark" height="38" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Development Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" height="38" />
     </td>
   </tr>
 </table>
 
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-### `02`  Let's Connect
+### 03 — Areas of Interest
 
-Interested in collaborating, sharing ideas, or discussing software development?
+- Full-Stack Web Application Development
+- Artificial Intelligence & Intelligent Applications
+- Software Architecture & System Design
+- Cloud Computing & DevOps
+- Backend Engineering & API Development
+
+---
+
+### 04 — Let's Connect
+
+Open to professional opportunities, collaboration, and meaningful
+discussions about software engineering and technology.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/isranjansathiyaseelan/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/isranjansathiyaseelan/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
-<!-- Animated Wave Footer -->
+<!-- Subtle Animated Divider -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff003c,50:8b0000,100:0d0507&height=100&section=footer&text=From%20Concept%20to%20Execution.&fontSize=16&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" />
+</p>
+
+<p align="center">
+  <i>From Concept to Execution.</i>
 </p>
