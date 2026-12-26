@@ -1,108 +1,61 @@
-<h1 align="center">Isranjan Sathiyaseelan</h1>
+# Isranjan Sathiyaseelan
 
-<p align="center">
-  Final-Year Software Engineering Student | Full-Stack Developer
-</p>
+**Full-Stack Developer · Final-Year Software Engineering Student**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3500&pause=1500&color=C0392B&center=true&vCenter=true&width=650&lines=Full-Stack+Development;AI-Powered+Applications;Cloud+Computing+%26+DevOps;Turning+Ideas+into+Software" alt="Typing SVG" />
-</p>
+I build full-stack applications with a focus on scalability, reliability, and the people who use them. TypeScript is my primary language.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/isranjansathiyaseelan/)
+[![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&logo=github&label=Followers)](https://github.com/YOUR_GITHUB_USERNAME)
+![Open to opportunities](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=flat-square)
 
-### 01 — About Me
-
-I am a final-year Software Engineering student passionate about
-building scalable, reliable, and user-focused software solutions.
-
-My interests include full-stack development, artificial intelligence,
-cloud technologies, and modern software architecture.
-
-```typescript
-const isranjan = {
-  role: "Software Engineering Student",
-  primaryLanguage: "TypeScript",
-  focus: [
-    "Full-Stack Development",
-    "AI-Powered Applications",
-    "Cloud & DevOps",
-    "Software Architecture"
-  ],
-  mission: "Turning ideas into meaningful software solutions."
-};
-```
+<!-- Add your email and CV links, then move this line outside the comment.
+[Email](mailto:YOUR_EMAIL) · [Resume](YOUR_CV_LINK)
+-->
 
 ---
 
-### 02 — Technical Skills
+## Profile
 
-<table>
-  <tr>
-    <td width="28%"><b>Programming Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=ts,js,java,python,cs&theme=dark" height="38" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="38" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,spring,dotnet&theme=dark" height="38" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases & ORM</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,prisma&theme=dark" height="38" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux&theme=dark" height="38" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Development Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" height="38" />
-    </td>
-  </tr>
-</table>
+Final-year Software Engineering student working across frontend, backend, data, and cloud. My main interests are backend engineering, system design, and building AI-powered applications that solve practical problems.
 
----
+## Technical Expertise
 
-### 03 — Areas of Interest
+| Area | Technologies |
+|---|---|
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **Cloud and DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
 
-- Full-Stack Web Application Development
-- Artificial Intelligence & Intelligent Applications
-- Software Architecture & System Design
-- Cloud Computing & DevOps
-- Backend Engineering & API Development
+## Engineering Principles
 
----
+- **Understand the problem first.** Be clear on what needs solving before choosing tools.
+- **Design for change.** Clear boundaries and simple interfaces make systems easier to extend.
+- **Prefer simplicity.** Choose the most straightforward solution that meets the requirement.
+- **Build for reliability.** Validate inputs, handle failures, and test what matters.
+- **Write for the next developer.** Readable code and useful documentation are part of the work.
 
-### 04 — Let's Connect
+## Current Focus
 
-Open to professional opportunities, collaboration, and meaningful
-discussions about software engineering and technology.
+- **Architecture and system design:** structuring applications that stay maintainable as they grow
+- **Backend and APIs:** designing clear, dependable services
+- **Cloud and DevOps:** containerisation and deployment
+- **Applied AI:** adding intelligent features to real software
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/isranjansathiyaseelan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<!-- Add 2 to 4 of your best projects, then remove the comment markers around this block.
+## Selected Work
 
-<!-- Subtle Animated Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" />
-</p>
+### [Project Name](REPO_URL)
+One sentence on what it does and who it is for.
 
-<p align="center">
-  <i>From Concept to Execution.</i>
-</p>
+- **Problem:** what needed solving
+- **Approach:** your role and the key design decision you made
+- **Outcome:** a result you can show, such as users, speed, or a live demo
+- **Stack:** Next.js, NestJS, PostgreSQL
+-->
+
+## Contact
+
+I welcome conversations about software engineering, collaboration, and professional opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/isranjansathiyaseelan/).
