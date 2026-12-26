@@ -2,8 +2,6 @@
 
 **Full-Stack Developer · Final-Year Software Engineering Student**
 
-I build full-stack applications with a focus on scalability, reliability, and the people who use them. TypeScript is my primary language.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/isranjansathiyaseelan/)
 [![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&logo=github&label=Followers)](https://github.com/YOUR_GITHUB_USERNAME)
 ![Open to opportunities](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=flat-square)
@@ -16,7 +14,7 @@ I build full-stack applications with a focus on scalability, reliability, and th
 
 ## Profile
 
-Final-year Software Engineering student working across frontend, backend, data, and cloud. My main interests are backend engineering, system design, and building AI-powered applications that solve practical problems.
+I build software at the intersection of engineering, data, and AI. With interests spanning full-stack development, system design, and cloud technologies, I enjoy exploring new tools, solving complex problems, and turning ideas into scalable, reliable applications that make a difference.
 
 ## Technical Expertise
 
