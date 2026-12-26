@@ -58,4 +58,4 @@ One sentence on what it does and who it is for.
 
 ## Contact
 
-I welcome conversations about software engineering, collaboration, and professional opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/isranjansathiyaseelan/).
+I welcome conversations about software engineering, collaboration, and professional opportunities. Reach me on [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/isranjansathiyaseelan/).
